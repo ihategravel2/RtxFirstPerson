@@ -1,0 +1,7 @@
+{
+  "name": "RtxFirstPerson",
+  "entry": "RtxFirstPerson.dll",
+  "version": "0.1.0",
+  "type": "native",
+  "platform": "client"
+}

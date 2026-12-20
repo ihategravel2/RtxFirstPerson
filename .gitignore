@@ -1,0 +1,13 @@
+/build/
+/bin/
+/sdk/
+/.vs/
+/.vscode/
+*.obj
+*.lib
+*.exp
+*.dll
+*.exe
+*.pdb
+*.log
+*.flag
