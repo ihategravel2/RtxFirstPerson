@@ -4,7 +4,13 @@ See your full character in ray-traced reflections and shadows while keeping the 
 
 This is a native **LeviLamina client mod** for **Windows x64, Bedrock GDK 1.26.60.05**. Version 0.1.0 was tested with LeviLamina 26.60.14 and BetterRTX 1.4.4. You need ray tracing enabled and an RTX resource pack with reflective materials.
 
-## Build
+## Download
+
+[Download RtxFirstPerson 0.1.0 for Bedrock 1.26.60.05 (Windows x64)](https://github.com/ihategravel2/RtxFirstPerson/releases/download/v0.1.0/RtxFirstPerson-0.1.0-1.26.60.05.zip)
+
+Extract the ZIP and follow the [installation steps](#install-and-check). The source archives on GitHub are for building the mod yourself.
+
+## Build from source
 
 Use PowerShell with Visual Studio 2022 C++ x64 build tools, LLVM `clang-cl`, and the Xmake header packages pinned in [build.ps1](build.ps1). The tested build uses the LeviLamina **26.60.9** client SDK. Supply an SDK directory containing these paths.
 
@@ -25,7 +31,7 @@ The script checks the bundled SafetyHook 0.8.0 and Zydis archive against its SHA
 
 ## Install and check
 
-1. Close Minecraft. Copy the entire `bin\RtxFirstPerson` folder into the matching LeviLamina instance's `mods` directory.
+1. Close Minecraft. Copy the extracted `RtxFirstPerson` folder into your LeviLamina instance's `mods` directory. If you built the mod yourself, copy `bin\RtxFirstPerson`.
 2. Check that `mods\RtxFirstPerson` contains `RtxFirstPerson.dll`, `manifest.json` and `ThirdPartyNotices.txt`.
 3. Open a ray-traced world and face a reflective surface in first person. Try changing held items, pausing and cycling cameras with F5.
 

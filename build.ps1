@@ -60,6 +60,11 @@ $out = (New-Item -ItemType Directory -Force -Path $OutputDir).FullName
 $savedEnv = @{}
 Push-Location -LiteralPath $build
 try {
+    # Keep local checkout paths out of compiler-generated file names in the DLL.
+    $safetyCpp = Resolve-Path -LiteralPath $safetyCpp -Relative
+    $zydisC = Resolve-Path -LiteralPath $zydisC -Relative
+    $modCpp = Resolve-Path -LiteralPath $modCpp -Relative
+    $rendererCpp = Resolve-Path -LiteralPath $rendererCpp -Relative
     foreach ($line in $vcEnv) {
         if ($line -match '^([^=]+)=(.*)$') {
             $name = $Matches[1]
